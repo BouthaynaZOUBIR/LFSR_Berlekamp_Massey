@@ -32,7 +32,7 @@ def save_complexity_profile(L=10, length=None):
     taps = PRIMITIVE_TAPS[L]
 
     # Generate an LFSR sequence
-    seed = [1] * L
+    seed = [1, 0, 1, 1, 0, 1, 0, 0, 1, 1]
 
     lfsr_sequence = generate_lfsr(
         seed,
